@@ -1,15 +1,13 @@
 // =====================================================================
-// Display.cpp  -  PERSON B
 // Prints the game to the console and reads the player's choices.
-//
 // Sources:
 //   - Reading input with getline: zyBooks string input section
-//   - Code written with help from Claude (Anthropic AI); cited per the
-//     class ai-citations.md policy.
+//   - Code written with help from Claude (Anthropic AI), and was Edited by me.
+//   - 
 // =====================================================================
 
 #include "Display.h"
-#include "Player.h"     // Player.h already includes Location.h
+#include "Player.h"     // Player.h already includes Location.h (peer 1)
 #include "Story.h"      // story text and ASCII art functions
 #include <iostream>
 #include <string>

@@ -1,31 +1,4 @@
-// =====================================================================
-// Display.h  -  PERSON B
-// Declares the functions that PRINT the game and READ the player's
-// choices in the console. (Simple version: no raylib needed.)
-//
-// HOW PERSON A USES THESE (example for the game loop in main.cpp):
-//
-//   ShowTitleScreen();
-//   Location* loc = startLocation;
-//   while (true) {
-//       string name = loc->GetLocName();
-//       PrintLocation(loc);                       // story text + art
-//       if (IsEnding(name)) { PrintEnding(loc, player); break; }
-//       PrintChoices(loc);                        // numbered choices
-//       int pick = AskChoice(loc->GetChoices().size());
-//       if (pick == -2) { PrintStatus(player); continue; }   // player typed i
-//       loc = loc->GetNextLoc(pick);
-//   }
-//
-// NOTE: all input here uses getline, so if you read input in your own
-// code (like the lock game) use getline too, or the Enter key from
-// one input can get read by the next one.
-//
-// Sources:
-//   Code written with help from Claude (Anthropic AI); cite this the way
-//   the class ai-citations.md page asks.
-// =====================================================================
-
+// part incomplete waiting for peer's code
 #ifndef DISPLAY_H
 #define DISPLAY_H
 

@@ -1,15 +1,10 @@
 // =====================================================================
-// AsciiArt.cpp  -  PERSON B
-// ASCII art pieces (the assignment needs at least 2) and the function
-// that decides which location shows which art.
-//
-// Raw string literals R"ART( ... )ART" let us paste art with backslashes
+// R"ART( ... )ART" let us paste art with backslashes
 // without escaping every one (C++11 feature).
 //
 // Sources:
-//   Art drawn with help from Claude (Anthropic AI); cite per the class
-//   ai-citations.md policy. If you swap in art from https://www.asciiart.eu/
-//   you MUST credit the artist in a comment above that piece.
+//   Art drawn with help from Claude (Anthropic AI);
+//   Art inspirations taken from https://www.asciiart.eu/
 // =====================================================================
 
 #include "Story.h"

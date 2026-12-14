@@ -1,9 +1,4 @@
 // =====================================================================
-// Story.cpp  -  PERSON B
-// All story text lives here. Person A's Location class has no text
-// field, so every function looks the text up by the location's NAME
-// (the string given to SetLocName). Person A: use these exact names!
-//
 // PREMISE: You drive to the abandoned Hollowbrook Sanatorium because
 // your sister Mara called you from inside, then the line went dead.
 //
@@ -28,8 +23,7 @@
 //
 // Sources:
 //   Story text and structure written with help from Claude (Anthropic AI);
-//   cite this per the class ai-citations.md page, and feel free to
-//   rewrite lines in your own words to make the story yours.
+//   and rewritten multiple lines by me.
 // =====================================================================
 
 #include "Story.h"
