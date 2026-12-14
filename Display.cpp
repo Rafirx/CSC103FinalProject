@@ -1,7 +1,7 @@
 // =====================================================================
 // Prints the game to the console and reads the player's choices.
 // Sources:
-//   - Reading input with getline: zyBooks string input section
+//   - zyBooks 
 //   - Code written with help from Claude (Anthropic AI), and was Edited by me.
 //   - 
 // =====================================================================
