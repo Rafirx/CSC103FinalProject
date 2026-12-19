@@ -22,8 +22,10 @@
 //  ending_coward, ending_madness (when sanity hits 0), ending_caught, ending_escape
 //
 // Sources:
-//   Story text and structure written with help from Claude (Anthropic AI);
-//   and rewritten multiple lines by me.
+//   - zyBooks, CSC 103: Sections of if / else if branches,
+//       Sections of strings and string comparison with ==
+//   - Story text and structure written with the help from Claude (Anthropic AI),
+//       and majorty of lines rewritten by me.
 // =====================================================================
 
 #include "Story.h"
