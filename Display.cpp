@@ -1,10 +1,13 @@
-// =====================================================================
-// Prints the game to the console and reads the player's choices.
 // Sources:
-//   - zyBooks 
-//   - Code written with help from Claude (Anthropic AI), and was Edited by me.
-//   - 
-// =====================================================================
+//   - zyBooks, CSC 103:
+//       Sections of strings / getline, Sections of vectors,
+//       Sections of for and while loops, Sections of functions,
+//       Sections of pass by reference, Sections of classes, pointers and ->
+//   - cppreference.com,
+//       https://en.cppreference.com/w/cpp/string/basic_string/getline
+//       Used to learn why getline after cin >> reads an empty line,
+//       so every input in this file uses getline.
+//   - Code written with help from Claude (Anthropic AI), and edited by me.
 
 #include "Display.h"
 #include "Player.h"     // Player.h already includes Location.h (peer 1)
