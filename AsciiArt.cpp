@@ -3,9 +3,12 @@
 // without escaping every one (C++11 feature).
 //
 // Sources:
-//   Art drawn with help from Claude (Anthropic AI);
-//   Art inspirations taken from https://www.asciiart.eu/
-// =====================================================================
+//   - zyBooks, CSC 103: Sections of functions that return a string
+//   - cppreference.com, "string literal" (raw string literals R"ART(...)ART"),
+//       https://en.cppreference.com/w/cpp/language/string_literal
+//   - ASCII art: drawn with help from Claude (Anthropic AI) and edited by me.
+//       Inspired by the style of pieces on https://www.asciiart.eu/
+//       (no specific piece copied).
 
 #include "Story.h"
 using namespace std;
